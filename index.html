@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>framebyframe — tools and projects for partner dance</title>
+<meta name="description" content="framebyframe: dance projects by Mateusz Zaborski, West Coast Swing dancer, judge and software engineer.">
+<link rel="canonical" href="https://framebyframehq.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="framebyframe">
+<meta property="og:description" content="Dance projects by Mateusz Zaborski.">
+<meta property="og:url" content="https://framebyframehq.github.io/">
+<meta property="og:image" content="https://framebyframehq.github.io/judging/og-image.jpg">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    background: radial-gradient(circle at 12% 0%, rgba(37, 99, 235, 0.16), transparent 55%), #050809;
+    color: #F8FAFC;
+    font-family: Inter, system-ui, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 72px 24px 40px;
+  }
+  main { width: 100%; max-width: 640px; display: flex; flex-direction: column; }
+  h1, h2 { font-family: 'Space Grotesk', system-ui, sans-serif; }
+  .mark { width: 72px; height: 72px; --logo-accent: #3B82F6; color: #FFFFFF; }
+  h1 { font-size: clamp(2.2rem, 9vw, 3.4rem); letter-spacing: -0.02em; margin: 20px 0 12px; }
+  .lead { color: #94A3B8; line-height: 1.6; max-width: 46ch; }
+  ul { list-style: none; margin-top: 36px; display: grid; gap: 12px; }
+  .card {
+    display: block;
+    padding: 18px 20px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.05);
+    color: inherit;
+    text-decoration: none;
+  }
+  .card h2 { font-size: 1.1rem; margin-bottom: 4px; }
+  .card p { color: #94A3B8; font-size: 0.9rem; line-height: 1.5; }
+  a.card { border-color: rgba(96, 165, 250, 0.55); background: rgba(37, 99, 235, 0.18); }
+  a.card:hover, a.card:focus-visible { background: rgba(37, 99, 235, 0.32); }
+  .soon { border-style: dashed; }
+  footer { margin-top: auto; padding-top: 48px; color: #64748B; font-size: 0.8rem; }
+</style>
+</head>
+<body>
+<main>
+  <!-- framebyframe mark, same geometry as logo.svg -->
+  <svg class="mark" viewBox="27 27 202 202" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <g stroke="currentColor" fill="currentColor">
+    <path d="M38 118V56Q38 38 56 38H118M218 138V200Q218 218 200 218H138" fill="none" stroke-width="22"/>
+    <circle cx="88" cy="90" r="15" stroke="none"/>
+    <path d="M80 118C74 150 90 178 118 192C106 166 104 144 106 122Z" stroke-width="7"/>
+  </g>
+  <g style="color:var(--logo-accent,#2563EB)" stroke="currentColor" fill="currentColor">
+    <circle cx="168" cy="90" r="15" stroke="none"/>
+    <path d="M176 118C182 150 166 178 138 192C150 166 152 144 150 122Z" stroke-width="7"/>
+    <path d="M98 126Q128 162 158 126" fill="none" stroke-width="11"/>
+  </g>
+  </svg>
+  <h1>framebyframe</h1>
+  <p class="lead">Dance projects by Mateusz Zaborski: West Coast Swing dancer, judge and software engineer.</p>
+  <ul>
+    <li><a class="card" href="/judging/"><h2>Judging profile →</h2><p>Judging experience, competition results and a one-page PDF.</p></a></li>
+    <li><div class="card soon"><h2>VidJog</h2><p>Coming soon.</p></div></li>
+    <li><div class="card soon"><h2>MeterLab</h2><p>Coming soon.</p></div></li>
+  </ul>
+  <footer>framebyframe • 2027</footer>
+</main>
+</body>
+</html>
